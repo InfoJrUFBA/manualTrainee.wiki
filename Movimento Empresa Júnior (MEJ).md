@@ -1,4 +1,3 @@
-## Movimento Empresa Júnior (MEJ)
 
 Provavelmente, você percebeu que a InfoJr UFBA não está sozinha nessa história. Pois é, somos apenas uma parte de um conjunto muito maior de Empresas Juniores.
 
